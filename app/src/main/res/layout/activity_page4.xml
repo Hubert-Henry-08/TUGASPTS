@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <TextView
+        android:id="@+id/head"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#FF8000"
+        android:gravity="center"
+        android:text="SILAHKAN MASUKKAN DATA ANDA"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:id="@+id/nama"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Masukkan Nama lengkap"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="Nama Lengkap Anda..."
+        android:backgroundTint="@android:color/darker_gray"
+        android:padding="10dp"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/alamat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Masukkan Alamat"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etAlamat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="Alamat Lengkap Anda..."
+        android:padding="10dp"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/no"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Masukkan No Telepon"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:inputType="phone"
+        android:hint="No Telepon Anda..."
+        android:padding="10dp"
+        android:layout_marginTop="4dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgTelepon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rbIna"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+62 (Indonesia)"
+            android:checked="true"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp" />
+
+        <RadioButton
+            android:id="@+id/rbBrun"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+673 (Brunei)"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp" />
+
+        <RadioButton
+            android:id="@+id/rbMalay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+60 (Malaysia)"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="LOGIN"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#FF0000"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"/>
+</LinearLayout>
